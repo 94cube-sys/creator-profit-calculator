@@ -14,6 +14,9 @@
 <meta name="theme-color" content="#080d19" media="(prefers-color-scheme: dark)">
 <!-- SEO: live domain set 2026-12-17 (GitHub Pages) -->
 <link rel="canonical" href="https://94cube-sys.github.io/creator-profit-calculator/">
+<link rel="alternate" hreflang="en" href="https://94cube-sys.github.io/creator-profit-calculator/">
+<link rel="alternate" hreflang="ko" href="https://94cube-sys.github.io/creator-profit-calculator/ko.html">
+<link rel="alternate" hreflang="x-default" href="https://94cube-sys.github.io/creator-profit-calculator/">
 <meta property="og:url" content="https://94cube-sys.github.io/creator-profit-calculator/">
 <meta property="og:image" content="https://94cube-sys.github.io/creator-profit-calculator/preview.png">
 <meta property="og:site_name" content="Creator NetProfit">
@@ -440,6 +443,15 @@ dialog::backdrop{background:rgba(6,10,20,.58); backdrop-filter:blur(3px)}
   #printArea li{margin-bottom:4px}
   #printArea .pr-foot{margin-top:20px; font-size:10px; color:#666; border-top:1px solid #ccc; padding-top:8px}
 }
+
+/* ============ Language switch (EN / KO) ============ */
+.lang-switch{display:inline-flex; border:1px solid var(--border-strong); border-radius:999px; overflow:hidden; background:var(--surface); flex:none}
+.lang-switch a{display:inline-grid; place-items:center; min-width:40px; padding:6px 10px; font-size:12px; font-weight:800; letter-spacing:.05em; color:var(--muted); text-decoration:none; line-height:1.2}
+.lang-switch a:hover{text-decoration:none; color:var(--text); background:var(--surface-3)}
+.lang-switch a.is-active{background:var(--grad); color:#fff}
+:root[data-theme="dark"] .lang-switch a.is-active{color:#04201a}
+@media (prefers-color-scheme: dark){ :root[data-theme="auto"] .lang-switch a.is-active{color:#04201a} }
+@media (max-width: 640px){ .lang-switch a{min-width:34px; padding:6px 7px; font-size:11.5px} }
 </style>
 </head>
 <body id="top">
@@ -467,6 +479,10 @@ dialog::backdrop{background:rgba(6,10,20,.58); backdrop-filter:blur(3px)}
     </nav>
 
     <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a class="is-active" href="index.html" hreflang="en" aria-current="page" title="English">EN</a>
+        <a href="ko.html" hreflang="ko" lang="ko" title="한국어 버전">KO</a>
+      </div>
       <button type="button" class="icon-btn" id="themeBtn" title="Theme: auto" aria-label="Change color theme">
         <span id="themeIcon" aria-hidden="true"></span>
       </button>
@@ -923,7 +939,7 @@ dialog::backdrop{background:rgba(6,10,20,.58); backdrop-filter:blur(3px)}
 
   <footer class="footer no-print">
     <span>Creator NetProfit · Free tool · No accounts, no cookies, no analytics.</span>
-    <span>Built for creators, freelancers &amp; digital sellers. <a href="#top">Back to top ↑</a></span>
+    <span>Built for creators, freelancers &amp; digital sellers · <a href="ko.html" hreflang="ko">한국어 버전</a> · <a href="#top">Back to top ↑</a></span>
   </footer>
 </main>
 

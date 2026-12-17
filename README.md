@@ -4,7 +4,8 @@
 
 A free, single-file, zero-dependency web tool for creators and freelancers. No signup, no cookies, no tracking, no server — it runs entirely in your browser and works offline.
 
-**▶ Live tool: https://94cube-sys.github.io/creator-profit-calculator/**
+**▶ Live tool (EN): https://94cube-sys.github.io/creator-profit-calculator/**
+**▶ 한국어판 (KRW): https://94cube-sys.github.io/creator-profit-calculator/ko.html**
 
 ![Creator & Freelancer Net-Profit & Fee Calculator](preview.png)
 
@@ -45,6 +46,17 @@ Save $7 vs. buying them separately; 30-day money-back guarantee.
 
 The calculator itself is free forever.
 
+## 한국어판 — ko.html
+
+`ko.html` is a separate Korean page built for the domestic market, not a translation of the fee list:
+
+- **Currency:** KRW only, no USD conversion field.
+- **Platforms compared:** 크몽 (tiered 16.4 / 9.4 / 4.4% + 3.3% PG + 10% VAT on fees), 탈잉 (ebook·VOD 20%, one-day 15%, multi-session 14%, membership 11% + 세금과공과 1/11 + 3.3% withholding), 클래스101 (payout ratio by service plan, PLUS·LITE 50% / PRO 30% / PREMIUM·BASIC 20%, minus 1/11 and withholding), 래트피드 (1.6% + 2.9% PG + VAT = 4.95%), and 직접 판매 (3.3% withholding, or VAT-inclusive/exclusive for registered businesses).
+- **Extras:** an inverse "charge this much to net X" figure per platform, an editable rate table (15 rates), freelance hourly rate in KRW (rounded to ₩100), and a Shorts estimator that converts USD RPM to KRW with an editable exchange rate.
+- **Links:** `EN / KO` switch in the top bar of both pages, `hreflang` alternates, and `ko.html` in `sitemap.xml`.
+
+Sources for every Korean rate are in the page's "요율과 출처" section (kmong expert centre, 탈잉 tutor guide, 클래스101 creator help, 래트피드 terms).
+
 ## Notes
 
 - Fee rates were checked in **December 2026** against each platform's published pricing (links are in the tool's "Rates & sources" section). Platforms change their pricing — every rate is editable in the tool.
@@ -53,7 +65,7 @@ The calculator itself is free forever.
 
 ## Run it locally
 
-Download `index.html` and open it in any browser — that is the whole app. Or serve the folder:
+Download `index.html` (or `ko.html`) and open it in any browser — that is the whole app. Or serve the folder:
 
 ```bash
 python3 -m http.server 8000
