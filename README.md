@@ -32,9 +32,14 @@ Monthly engaged views × RPM (country presets: US $0.328, KR $0.185, UK $0.166, 
 
 Across all three: dark/light/auto theme, instant live calculation, shareable URL state (`#s=…`), print-ready PDF summary, and a mobile layout.
 
-## Optional Pro workbook
+## Optional 2027 bundle
 
-If you want to track this every month, there is a **$14 one-time Pro spreadsheet** (fee tracker, quarterly tax planner, rate card & quote builder, Shorts RPM log) here:
+If you want to track this every month, there is **The 2027 Freelancer Bundle — Money + Sprint**, **$19 one-time** (two Excel / Google Sheets workbooks + free updates for the 2027 editions):
+
+- **Freelancer Income & Tax Planner 2027** — 5 tabs: income, invoices and tax reserve
+- **12-Week Sprint Tracker 2027** — 3 tabs + guide, three goals in twelve weeks
+
+Save $7 vs. buying them separately; 30-day money-back guarantee.
 
 **https://cube941.gumroad.com/l/2027-freelancer-bundle**
 
